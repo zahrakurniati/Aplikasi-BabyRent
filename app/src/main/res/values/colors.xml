@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Warna Utama -->
+    <color name="primary">#78927C</color>
+    <color name="primary_container">#E8EEE5</color>
+    <color name="on_primary_container">#344C3D</color>
+
+    <!-- Background dan Card -->
+    <color name="ground">#F7F8F2</color>
+    <color name="card">#FFFFFF</color>
+    <color name="border">#E8EEE5</color>
+    <color name="outline">#858D82</color>
+
+    <!-- Warna Teks -->
+    <color name="ink">#344C3D</color>
+    <color name="muted">#858D82</color>
+
+    <!-- Gambar / Thumbnail -->
+    <color name="thumb">#F3E9D8</color>
+    <color name="thumb_icon">#795F3D</color>
+
+    <!-- Warna Aksen -->
+    <color name="apricot">#F3E9D8</color>
+    <color name="on_apricot">#795F3D</color>
+    <color name="danger">#C65D55</color>
+
+    <!-- Status Menunggu -->
+    <color name="st_menunggu_bg">#FFF1D6</color>
+    <color name="st_menunggu_fg">#795F3D</color>
+
+    <!-- Status Disetujui -->
+    <color name="st_disetujui_bg">#E8EEE5</color>
+    <color name="st_disetujui_fg">#58765E</color>
+
+    <!-- Status Disewa -->
+    <color name="st_disewa_bg">#DCE9DC</color>
+    <color name="st_disewa_fg">#344C3D</color>
+
+    <!-- Status Selesai -->
+    <color name="st_selesai_bg">#ECEEEA</color>
+    <color name="st_selesai_fg">#58645A</color>
+
+    <!-- Status Ditolak -->
+    <color name="st_ditolak_bg">#F8E4E1</color>
+    <color name="st_ditolak_fg">#A34F48</color>
+
+</resources>

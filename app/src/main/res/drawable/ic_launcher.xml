@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Lingkaran Luar -->
+    <path
+        android:fillColor="#78927C"
+        android:pathData="M48,0 A48,48 0,1 1,48 96 A48,48 0,1 1,48 0"/>
+
+    <!-- Lingkaran Cream -->
+    <path
+        android:fillColor="#F7F8F2"
+        android:pathData="M48,5 A43,43 0,1 1,48 91 A43,43 0,1 1,48 5"/>
+
+    <!-- Hiasan Hati -->
+    <path
+        android:fillColor="#78927C"
+        android:pathData="M17,29 C12,23 22,19 25,26 C28,19 38,23 33,30 L25,37 Z"/>
+
+    <path
+        android:fillColor="#78927C"
+        android:pathData="M72,27 C68,21 77,18 80,24 C84,18 92,22 87,29 L80,35 Z"/>
+
+    <!-- Teddy Bear -->
+    <path
+        android:fillColor="#C5A27D"
+        android:pathData="M13,49 C8,43 15,37 20,42 C24,35 32,40 31,47 C39,50 39,62 32,65 L14,65 C8,62 8,54 13,49 Z"/>
+
+    <path
+        android:fillColor="#F3E9D8"
+        android:pathData="M17,51 C17,47 23,47 24,52 C24,56 18,57 17,51 Z"/>
+
+    <path
+        android:fillColor="#795F3D"
+        android:pathData="M16,52 A1.5,1.5 0,1 1,19 52 A1.5,1.5 0,1 1,16 52 M26,52 A1.5,1.5 0,1 1,29 52 A1.5,1.5 0,1 1,26 52"/>
+
+    <!-- Botol Susu -->
+    <path
+        android:fillColor="#F3E9D8"
+        android:pathData="M76,40 L85,42 L82,62 L73,60 Z"/>
+
+    <path
+        android:fillColor="#78927C"
+        android:pathData="M77,37 L87,39 L86,43 L76,41 Z"/>
+
+    <!-- Rambut Bayi -->
+    <path
+        android:fillColor="#795F3D"
+        android:pathData="M28,39 C25,24 36,15 47,17 C60,13 70,25 68,40 Z"/>
+
+    <!-- Telinga -->
+    <path
+        android:fillColor="#F2CBAA"
+        android:pathData="M30,38 C22,33 22,48 31,50 Z M66,38 C74,33 74,48 65,50 Z"/>
+
+    <!-- Wajah Bayi -->
+    <path
+        android:fillColor="#F6D5B8"
+        android:pathData="M31,31 C31,21 39,19 48,19 C59,19 65,26 65,37 L65,46 C65,56 58,62 48,62 C38,62 31,55 31,45 Z"/>
+
+    <!-- Rambut Depan -->
+    <path
+        android:fillColor="#795F3D"
+        android:pathData="M31,34 C29,23 39,16 47,19 C55,15 64,24 65,34 C58,31 55,27 53,24 C47,30 39,30 31,34 Z"/>
+
+    <!-- Mata -->
+    <path
+        android:fillColor="#344C3D"
+        android:pathData="M38,40 A2,2 0,1 1,42 40 A2,2 0,1 1,38 40 M54,40 A2,2 0,1 1,58 40 A2,2 0,1 1,54 40"/>
+
+    <!-- Pipi -->
+    <path
+        android:fillColor="#E9AFA0"
+        android:pathData="M34,47 Q38,44 41,48 Q38,52 34,47 Z M55,48 Q58,44 62,47 Q58,52 55,48 Z"/>
+
+    <!-- Mulut -->
+    <path
+        android:fillColor="#795F3D"
+        android:pathData="M43,52 Q48,59 53,52 Q48,55 43,52 Z"/>
+
+    <!-- Badan Bayi -->
+    <path
+        android:fillColor="#78927C"
+        android:pathData="M35,62 Q48,56 61,62 L68,72 L28,72 Z"/>
+
+    <!-- Tangan Bayi -->
+    <path
+        android:fillColor="#F6D5B8"
+        android:pathData="M34,63 Q29,62 29,68 Q30,73 38,72 L42,68 Z M62,63 Q67,62 67,68 Q66,73 58,72 L54,68 Z"/>
+
+    <!-- Papan Tulisan -->
+    <path
+        android:fillColor="#344C3D"
+        android:pathData="M5,68 Q5,65 9,65 L87,65 Q91,65 91,68 L91,84 Q91,87 87,87 L9,87 Q5,87 5,84 Z"/>
+
+    <!-- BABYRENT -->
+    <group
+        android:scaleX="0.88"
+        android:translateX="5">
+
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="
+        M12,73 L12,84 L18,84 Q22,84 22,81 Q22,78 19,78 Q21,77 21,75 Q21,73 17,73 Z
+        M15,75 L17,75 Q19,75 19,76.5 Q19,78 17,78 L15,78 Z
+        M15,80 L18,80 Q20,80 20,81.5 Q20,82 18,82 L15,82 Z
+
+        M23,84 L26,73 L29,73 L32,84 L29,84 L28,81 L25,81 L24,84 Z
+        M26,79 L28,79 L27,75 Z
+
+        M34,73 L34,84 L40,84 Q44,84 44,81 Q44,79 41,78 Q43,77 43,75 Q43,73 39,73 Z
+        M37,75 L39,75 Q41,75 41,76 Q41,78 39,78 L37,78 Z
+        M37,80 L39,80 Q41,80 41,81 Q41,82 39,82 L37,82 Z
+
+        M45,73 L48,73 L51,77 L54,73 L57,73 L52,80 L52,84 L49,84 L49,80 Z
+
+        M59,73 L65,73 Q69,73 69,76 Q69,78 66,79 L70,84 L66,84 L63,79 L62,79 L62,84 L59,84 Z
+        M62,75 L65,75 Q67,75 67,76 Q67,77 65,77 L62,77 Z
+
+        M72,73 L80,73 L80,75 L75,75 L75,77 L79,77 L79,79 L75,79 L75,82 L80,82 L80,84 L72,84 Z
+
+        M82,73 L85,73 L89,79 L89,73 L92,73 L92,84 L89,84 L85,78 L85,84 L82,84 Z
+
+        M94,73 L103,73 L103,76 L100,76 L100,84 L97,84 L97,76 L94,76 Z"/>
+    </group>
+</vector>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#F7F8F2"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Konfirmasi Pembayaran"
+            android:textColor="#344C3D"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Silakan lakukan pembayaran uang muka untuk melanjutkan penyewaan."
+            android:textColor="#858D82"
+            android:textSize="13sp" />
+
+        <!-- Nominal DP -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="#E8EEE5"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/tvJudulNominal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Transfer DP 50% sebesar"
+                android:textColor="#58765E"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvDpBesar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="#344C3D"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Uang muka penyewaan"
+                android:textColor="#78927C"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+        <!-- Informasi Rekening -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Informasi Rekening"
+            android:textColor="#344C3D"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#FFFFFF"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bank tujuan"
+                android:textColor="#858D82"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvBank"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:textColor="#344C3D"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="#E8EEE5" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nomor rekening"
+                android:textColor="#858D82"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvNoRek"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="#344C3D"
+                android:textSize="25sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvAtasNama"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:textColor="#858D82"
+                android:textSize="13sp" />
+
+            <!-- Tombol Salin -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSalin"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="18dp"
+                android:text="Salin Nomor Rekening"
+                android:textAllCaps="false"
+                android:textColor="#58765E"
+                app:cornerRadius="12dp"
+                app:strokeColor="#78927C" />
+
+        </LinearLayout>
+
+        <!-- Langkah Pembayaran -->
+        <TextView
+            android:id="@+id/tvLangkah"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_search"
+            android:backgroundTint="#F3E9D8"
+            android:padding="16dp"
+            android:textColor="#795F3D"
+            android:textSize="13sp" />
+
+        <!-- Catatan -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:gravity="center"
+            android:text="Pastikan nominal dan rekening tujuan sudah benar sebelum melakukan transfer."
+            android:textColor="#858D82"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+</ScrollView>

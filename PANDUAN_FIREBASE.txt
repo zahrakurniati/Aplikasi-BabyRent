@@ -1,0 +1,26 @@
+BABYRENT - PERSIAPAN INTEGRASI FIREBASE
+
+Konfigurasi Firebase dari pemilik project telah dipasang:
+- Project ID: babyrent-85790
+- Android package: com.sewabayi.app
+- File konfigurasi: app/google-services.json
+
+Yang sudah disiapkan pada proyek ini:
+1. Google Services Gradle plugin.
+2. Firebase BoM.
+3. Firebase Authentication, Cloud Firestore, dan Firebase Storage SDK.
+
+PENTING:
+- Ini adalah tahap menghubungkan SDK/config Firebase, bukan migrasi data aplikasi.
+- Data SQLite yang sudah ada belum otomatis disalin ke cloud.
+- Chat yang ada di kode saat ini masih lokal/SQLite; belum realtime antarperangkat.
+- Sebelum digunakan sungguhan, aktifkan Authentication, buat Firestore dan Storage di Firebase Console,
+  lalu terapkan Security Rules yang membatasi akses berdasarkan akun/peran. Jangan gunakan rules publik.
+- Setelah membuka proyek di Android Studio, pilih File > Sync Project with Gradle Files.
+- Pastikan koneksi internet tersedia saat Gradle mengunduh plugin/dependensi.
+
+Nomor admin WhatsApp: 097875946667
+Format tautan WhatsApp internasional: https://wa.me/6297875946667
+
+Setelah sync berhasil, tahap berikutnya adalah mengimplementasikan login Firebase, sinkronisasi
+SQLite-ke-Firestore, dan chat realtime dengan aturan akses aman.

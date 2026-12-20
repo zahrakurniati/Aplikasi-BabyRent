@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#F7F8F2"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pengembalian Barang"
+            android:textColor="#344C3D"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Periksa kondisi barang sebelum menyelesaikan proses pengembalian."
+            android:textColor="#858D82"
+            android:textSize="13sp" />
+
+        <!-- Informasi Penyewaan -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#E8EEE5"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="INFORMASI PENYEWAAN"
+                android:textColor="#58765E"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#344C3D"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <!-- Tanggal Pengembalian -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Tanggal Pengembalian"
+            android:textColor="#344C3D"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Pilih tanggal saat barang dikembalikan."
+            android:textColor="#858D82"
+            android:textSize="12sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTanggal"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="10dp"
+            android:text="Pilih tanggal pengembalian"
+            android:textAllCaps="false"
+            android:textColor="#58765E"
+            app:cornerRadius="12dp"
+            app:strokeColor="#78927C" />
+
+        <!-- Kondisi Barang -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="Kondisi Barang"
+            android:textColor="#344C3D"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Pilih kondisi barang setelah dikembalikan."
+            android:textColor="#858D82"
+            android:textSize="12sp" />
+
+        <RadioGroup
+            android:id="@+id/rgKondisi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#FFFFFF"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <RadioButton
+                android:id="@+id/rbBaik"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:buttonTint="#78927C"
+                android:checked="true"
+                android:paddingStart="8dp"
+                android:text="Baik"
+                android:textColor="#344C3D"
+                android:textSize="14sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#EEF0E9" />
+
+            <RadioButton
+                android:id="@+id/rbRingan"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:buttonTint="#78927C"
+                android:paddingStart="8dp"
+                android:text="Rusak ringan"
+                android:textColor="#344C3D"
+                android:textSize="14sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#EEF0E9" />
+
+            <RadioButton
+                android:id="@+id/rbBerat"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:buttonTint="#78927C"
+                android:paddingStart="8dp"
+                android:text="Rusak berat"
+                android:textColor="#344C3D"
+                android:textSize="14sp" />
+
+        </RadioGroup>
+
+        <!-- Biaya Kerusakan -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilRusak"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:hint="Biaya kerusakan (Rp)"
+            android:visibility="gone"
+            app:boxCornerRadiusBottomEnd="12dp"
+            app:boxCornerRadiusBottomStart="12dp"
+            app:boxCornerRadiusTopEnd="12dp"
+            app:boxCornerRadiusTopStart="12dp"
+            app:boxStrokeColor="#78927C">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etRusak"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:padding="14dp"
+                android:textColor="#344C3D" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Informasi Denda -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="#F3E9D8"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="INFORMASI DENDA"
+                android:textColor="#795F3D"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvDenda"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="#795F3D"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

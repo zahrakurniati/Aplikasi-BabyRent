@@ -1,0 +1,6 @@
+// Konfigurasi root. Versi plugin di sini cocok dengan Android Studio Koala / Ladybug.
+// Jika Android Studio menawarkan "Upgrade Android Gradle Plugin", boleh disetujui.
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
+    id 'com.google.gms.google-services' version '4.4.2' apply false
+}
